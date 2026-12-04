@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "2026-12-03-1c785b89",
+  "dataAsOf": "2026-12-03",
+  "trialCount": 503,
+  "files": {
+    "trials": "snapshots/2026-12-03-1c785b89/trials.json",
+    "vocabulary": "snapshots/2026-12-03-1c785b89/vocabulary.json",
+    "records": "snapshots/2026-12-03-1c785b89/records/"
+  }
+}

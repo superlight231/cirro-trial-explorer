@@ -1,0 +1,160 @@
+{
+  "phases": [
+    {
+      "key": "EARLY_PHASE1",
+      "label": "Early Phase 1",
+      "short": "Early 1",
+      "description": "Exploratory first-in-human study using very small doses in a few people, to learn how a drug behaves in the body. Sometimes called Phase 0."
+    },
+    {
+      "key": "PHASE1",
+      "label": "Phase 1",
+      "short": "Phase 1",
+      "description": "First tests in a small group of people. The main goal is to find a safe dose and learn about side effects."
+    },
+    {
+      "key": "PHASE1_PHASE2",
+      "label": "Phase 1/2",
+      "short": "Phase 1/2",
+      "description": "Combines Phase 1 and Phase 2 in one study: it finds a safe dose, then looks for early signs that the treatment works."
+    },
+    {
+      "key": "PHASE2",
+      "label": "Phase 2",
+      "short": "Phase 2",
+      "description": "Tests whether the treatment works for a specific condition in a larger group, while continuing to watch for side effects."
+    },
+    {
+      "key": "PHASE2_PHASE3",
+      "label": "Phase 2/3",
+      "short": "Phase 2/3",
+      "description": "Combines Phase 2 and Phase 3 in one study, moving from early evidence of benefit straight into a larger comparison."
+    },
+    {
+      "key": "PHASE3",
+      "label": "Phase 3",
+      "short": "Phase 3",
+      "description": "Compares the treatment with the current standard of care in a large group. Results often support regulatory approval."
+    },
+    {
+      "key": "PHASE4",
+      "label": "Phase 4",
+      "short": "Phase 4",
+      "description": "Studies a treatment after it is approved, to learn about long-term benefits and risks in everyday use."
+    },
+    {
+      "key": "NA",
+      "label": "No phase (not applicable)",
+      "short": "No phase",
+      "description": "Phases describe drug development. Studies that assign a device, surgery, radiotherapy technique or behavior change usually have no phase."
+    },
+    {
+      "key": "NOT_REPORTED",
+      "label": "Phase not reported",
+      "short": "Not reported",
+      "description": "The registry record lists no phase for a study that assigns a treatment, or for a study whose type isn't reported."
+    },
+    {
+      "key": "OBSERVATIONAL",
+      "label": "Observational (no phase)",
+      "short": "Observational",
+      "description": "Follows patients without assigning a treatment, for example to track outcomes or collect samples. Phases don't apply."
+    }
+  ],
+  "statusGroups": [
+    {
+      "key": "OPEN",
+      "label": "Open to enrollment",
+      "short": "Open",
+      "description": "Currently enrolling new participants."
+    },
+    {
+      "key": "UPCOMING",
+      "label": "Not yet recruiting",
+      "short": "Not yet",
+      "description": "Registered, but not yet enrolling participants."
+    },
+    {
+      "key": "ONGOING",
+      "label": "Closed, still running",
+      "short": "Closed, running",
+      "description": "Not open to new patients: enrollment has closed, or only people the study team invites can join. Participants are still being treated or followed up."
+    },
+    {
+      "key": "FINISHED",
+      "label": "Finished",
+      "short": "Finished",
+      "description": "The study ended as planned."
+    },
+    {
+      "key": "STOPPED",
+      "label": "Stopped or paused",
+      "short": "Stopped or paused",
+      "description": "Paused or ended before its planned finish, or withdrawn before anyone enrolled. The record usually gives a reason."
+    },
+    {
+      "key": "UNKNOWN",
+      "label": "Status unknown",
+      "short": "Unknown",
+      "description": "The sponsor has not confirmed the status in over two years, or the record gives no recognized status."
+    }
+  ],
+  "statuses": [
+    { "key": "RECRUITING", "label": "Recruiting", "group": "OPEN", "description": "Currently enrolling participants." },
+    { "key": "AVAILABLE", "label": "Available", "group": "OPEN", "description": "Expanded access is currently available for this treatment." },
+    { "key": "NOT_YET_RECRUITING", "label": "Not yet recruiting", "group": "UPCOMING", "description": "The study has not started enrolling participants." },
+    { "key": "ENROLLING_BY_INVITATION", "label": "Enrolling by invitation", "group": "ONGOING", "description": "Enrolling only people the study team invites, often from an earlier study." },
+    { "key": "ACTIVE_NOT_RECRUITING", "label": "Active, not recruiting", "group": "ONGOING", "description": "Participants are being treated or followed, but nobody new is enrolling." },
+    { "key": "COMPLETED", "label": "Completed", "group": "FINISHED", "description": "The study ended normally." },
+    { "key": "APPROVED_FOR_MARKETING", "label": "Approved for marketing", "group": "FINISHED", "description": "The treatment has been approved for sale, so expanded access has ended." },
+    { "key": "NO_LONGER_AVAILABLE", "label": "No longer available", "group": "FINISHED", "description": "Expanded access was available but has now ended." },
+    { "key": "SUSPENDED", "label": "Suspended", "group": "STOPPED", "description": "Paused before completion. It may resume." },
+    { "key": "TERMINATED", "label": "Terminated", "group": "STOPPED", "description": "Stopped early and will not resume." },
+    { "key": "WITHDRAWN", "label": "Withdrawn", "group": "STOPPED", "description": "Stopped before enrolling its first participant." },
+    { "key": "TEMPORARILY_NOT_AVAILABLE", "label": "Temporarily not available", "group": "STOPPED", "description": "Expanded access is paused for now." },
+    { "key": "WITHHELD", "label": "Withheld", "group": "UNKNOWN", "description": "The registry is not showing this study's status." },
+    { "key": "UNKNOWN", "label": "Unknown status", "group": "UNKNOWN", "description": "The study's last known status was open or running, but it has not been confirmed in over two years." },
+    { "key": "NOT_REPORTED", "label": "Status not reported", "group": "UNKNOWN", "description": "The registry record gives no status this explorer recognizes." }
+  ],
+  "studyTypes": [
+    { "key": "INTERVENTIONAL", "label": "Interventional", "description": "Participants receive a treatment or procedure assigned by the study, so its effect can be measured." },
+    { "key": "OBSERVATIONAL", "label": "Observational", "description": "Researchers observe people and record outcomes. The study does not assign any treatment." },
+    { "key": "EXPANDED_ACCESS", "label": "Expanded access", "description": "A route for patients who can't join a trial to receive an investigational treatment outside one." },
+    { "key": "NOT_REPORTED", "label": "Type not reported", "description": "The registry record does not state a recognized study type." }
+  ],
+  "sponsorClasses": [
+    { "key": "INDUSTRY", "label": "Industry", "description": "A pharmaceutical, biotech or device company." },
+    { "key": "NIH", "label": "NIH", "description": "The U.S. National Institutes of Health." },
+    { "key": "FED", "label": "U.S. federal agency", "description": "A U.S. federal agency other than the NIH." },
+    { "key": "OTHER_GOV", "label": "Other government", "description": "A government body outside the U.S. federal government." },
+    { "key": "NETWORK", "label": "Research network", "description": "A cooperative group or research network." },
+    { "key": "INDIV", "label": "Individual", "description": "An individual investigator." },
+    { "key": "OTHER", "label": "Academic or other", "description": "Usually a university, hospital or foundation." },
+    { "key": "UNKNOWN", "label": "Unknown", "description": "The registry does not classify this sponsor." }
+  ],
+  "dataNotes": [
+    { "key": "ENROLLMENT_MISSING", "label": "Enrollment not reported", "description": "The record does not say how many participants the study plans to enroll or enrolled." },
+    { "key": "PHASE_NOT_REPORTED", "label": "Phase not reported", "description": "The study assigns a treatment, or doesn't say what kind of study it is, but lists no phase, so it is grouped under \"Phase not reported\"." },
+    { "key": "SUMMARY_MISSING", "label": "No summary", "description": "The record has no brief summary." },
+    { "key": "NO_LOCATIONS", "label": "No sites listed", "description": "The record lists no study locations, so we can't say where it runs." },
+    { "key": "STATUS_NOT_VERIFIED", "label": "Status not recently verified", "description": "The sponsor has not confirmed the status in the 12 months before this snapshot. It may be out of date." },
+    { "key": "OVERDUE_ESTIMATE", "label": "Estimated date has passed", "description": "An estimated start or completion date is already in the past, but the record hasn't been updated with the actual date." },
+    { "key": "UNRECOGNIZED_VALUE", "label": "Unrecognized value", "description": "The registry left out the status or study type, or used a phase, status, study type or sponsor type this explorer doesn't know. It is shown as not reported." }
+  ],
+  "terms": [
+    { "key": "nctId", "label": "NCT number", "description": "The unique ID ClinicalTrials.gov gives each study. Use it to find the official record." },
+    { "key": "phase", "label": "Phase", "description": "The stage of drug development a study belongs to, from first tests in people (Phase 1) to studies after approval (Phase 4)." },
+    { "key": "status", "label": "Status", "description": "Where the study is in its life cycle, for example open to enrollment or finished." },
+    { "key": "enrollment", "label": "Enrollment", "description": "How many participants the study enrolled (actual) or plans to enroll (estimated)." },
+    { "key": "estimated", "label": "Estimated", "description": "A planned value the sponsor expects. It becomes \"actual\" once the event happens and the record is updated." },
+    { "key": "primaryCompletion", "label": "Primary completion", "description": "When the last participant is examined for the main question the study answers. Results usually follow." },
+    { "key": "completion", "label": "Study completion", "description": "When the last participant has their final visit, including follow-up for secondary questions." },
+    { "key": "sponsor", "label": "Sponsor", "description": "The organization or person responsible for starting and running the study." },
+    { "key": "intervention", "label": "Intervention", "description": "The treatment, procedure or other action the study gives participants." },
+    { "key": "primaryOutcome", "label": "Primary outcome", "description": "The main thing the study measures to answer its question, such as survival time." },
+    { "key": "eligibility", "label": "Eligibility", "description": "Who can and cannot take part, such as age limits and required diagnoses." },
+    { "key": "healthyVolunteers", "label": "Healthy volunteers", "description": "Whether people without the condition can take part." },
+    { "key": "statusVerified", "label": "Status verified", "description": "The month the sponsor last confirmed the study's status was correct." },
+    { "key": "hasResults", "label": "Results posted", "description": "Whether summary results have been posted to ClinicalTrials.gov." }
+  ]
+}
